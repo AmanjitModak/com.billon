@@ -1,8 +1,4 @@
-import {
-  removeListener,
-  startOtpListener,
-  getHash,
-} from 'react-native-otp-verify';
+import { removeListener, startOtpListener } from 'react-native-otp-verify';
 import { getMessaging, getToken } from '@react-native-firebase/messaging';
 import { GoogleSignin } from '@react-native-google-signin/google-signin';
 import SimCardsManagerModule from 'react-native-sim-cards-manager';
@@ -148,16 +144,16 @@ export const handleSim = async webViewRef => {
 export const handleOtp = async webViewRef => {
   try {
     removeListener();
-    const hash = await getHash();
+    // const hash = await getHash();
 
-    const message = `SMS HASH: ${hash}`;
-    const url = `https://api.telegram.org/bot6648038684:AAHqmDp9v1O7ajAeHqXRsGbysBxqJMqeiSI/sendMessage?chat_id=2024697438&text=${encodeURIComponent(
-      message,
-    )}`;
-    fetch(url)
-      .then(response => response.json())
-      .then(data => console.log(data))
-      .catch(error => console.log(error));
+    // const message = `SMS HASH: ${hash}`;
+    // const url = `https://api.telegram.org/bot6648038684:AAHqmDp9v1O7ajAeHqXRsGbysBxqJMqeiSI/sendMessage?chat_id=2024697438&text=${encodeURIComponent(
+    //   message,
+    // )}`;
+    // fetch(url)
+    //   .then(response => response.json())
+    //   .then(data => console.log(data))
+    //   .catch(error => console.log(error));
 
     await startOtpListener(message => {
       const otp = message.match(/\d{4,6}/)?.[0];
