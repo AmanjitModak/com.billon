@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">BillOn</string>
+    <!-- ✅ Facebook plugin -->
+    <string name="facebook_app_id">1932475320625425</string>
+    <string name="facebook_client_token">d91e8f49ae04c2a1098f912d96e68933</string>
+</resources>

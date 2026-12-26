@@ -1,0 +1,10 @@
+{
+    "name": "BillOn",
+    "colorCode": "#001ff4",
+    "webClientId": "254514302990-o73jh3jrlqca2pkucof6bt520q7ohkpe.apps.googleusercontent.com",
+    "domain": "https://app.billon.in/",
+    "defaultPush": {
+        "title": "😊 Everything is Running Smoothly!",
+        "body": "All services are up and running as usual. Enjoy uninterrupted services. Have a great day."
+    }
+}
